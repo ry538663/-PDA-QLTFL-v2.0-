@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Dataset & Models (Too large for standard GitHub)
+dataset/*.csv
+dataset/cache/
+models/*.pkl
+
+# Results & Graphs (Generated at runtime)
+graphs/*.png
+results/*.csv
+results/*.json
+results/*.md
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

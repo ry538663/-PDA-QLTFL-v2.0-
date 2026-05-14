@@ -1,0 +1,11 @@
+flask
+flask-socketio
+pandas
+numpy
+scikit-learn
+scikit-fuzzy
+matplotlib
+plotly
+tensorflow
+requests
+cryptography
